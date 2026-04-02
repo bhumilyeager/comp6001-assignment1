@@ -1,0 +1,12 @@
+opencv-python
+numpy
+matplotlib
+scikit-image
+torch
+torchvision
+ultralytics
+pillow
+pycocotools
+jupyter
+scipy
+tqdm
